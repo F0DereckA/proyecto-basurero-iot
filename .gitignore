@@ -1,0 +1,19 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/.kotlin/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Credenciales y secretos locales (no subir a GitHub)
+app/google-services.json
+arduino/**/secrets.h
+.env
+.env.*
+*.keystore
+*.jks
